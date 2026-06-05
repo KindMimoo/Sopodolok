@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-coffee-brown: #4E342E;
+  --color-espresso: #3E2723;
+  --color-cream: #F5F1EA;
+  --color-cream-dark: #EAE3D5;
+  --color-caramel: #C28B52;
+  --color-caramel-light: #DFB58C;
+}
+
+/* Print stylesheet styling for clean, crisp receipt prints */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #receipt-print-area, #receipt-print-area * {
+    visibility: visible;
+  }
+  #receipt-print-area {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 3in;
+    margin: 0;
+    padding: 10px;
+    background: white;
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* Custom fine lines and grid styled layout */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F5F1EA;
+}
+::-webkit-scrollbar-thumb {
+  background: #C28B52;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4E342E;
+}
+
+body {
+  background-color: #F5F1EA;
+  color: #3E2723;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+

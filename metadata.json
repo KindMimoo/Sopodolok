@@ -1,0 +1,6 @@
+{
+  "name": "SopoDolok POS",
+  "description": "A premium Swiss-style Point of Sales system designed for SopoDolok Coffee Shop, featuring fast transactions, inventory management, customer lookup, employee logs, and high-fidelity sales analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
